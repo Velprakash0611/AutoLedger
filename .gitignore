@@ -1,0 +1,13 @@
+# Environment files (never commit secrets)
+.env
+
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.log
