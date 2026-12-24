@@ -1,7 +1,5 @@
 # Environment files (never commit secrets)
 .env
-
-
 # Python
 .venv/
 __pycache__/
